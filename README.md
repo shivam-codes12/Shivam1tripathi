@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi, I'm Shivam Tripathi 👋
 
-<!--
-**Shivam1tripathi/Shivam1tripathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development Engineer | React.js | TypeScript | MERN | Java
 
-Here are some ideas to get you started:
+Currently working as a Software Development Engineer Intern at HealthifyMe, building production-grade applications with React.js and TypeScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+Frontend
+- React.js
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+- Tailwind CSS
+
+Backend
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+
+Programming
+- Java
+- SQL
+- Git
+- GitHub
+
+## Featured Projects
+
+### Linkkr
+Social media platform with authentication, role-based access, and content sharing.
+
+Tech:
+React • Node.js • MongoDB • JWT
+
+### Shopit
+Full-stack e-commerce platform.
+
+Tech:
+React • Express • MongoDB
+
+### Collaborative Whiteboard
+Real-time collaborative whiteboard using Socket.io.
+
+Tech:
+React • Socket.io • Node.js
+
+## Current Focus
+
+- TypeScript
+- System Design
+- Java
+- DSA
+- React Performance
+
+## Connect
+
+LinkedIn:
+your linkedin
+
+Email:
+your email
