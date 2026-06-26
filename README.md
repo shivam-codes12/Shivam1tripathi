@@ -56,8 +56,6 @@ React • Socket.io • Node.js
 
 ## Connect
 
-LinkedIn:
-your linkedin
+LinkedIn:https://www.linkedin.com/in/shivam-tripathi12/
 
-Email:
-your email
+Email:shivamtripathi504@gmail.com
